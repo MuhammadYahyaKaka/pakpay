@@ -1,0 +1,13 @@
+{
+  "users": [],
+  "transactions": [],
+  "settings": {
+    "transferFeePercent": 0,
+    "dailySendLimit": 50000
+  },
+  "seq": {
+    "user": 0,
+    "txn": 0,
+    "account": 1000000000
+  }
+}
