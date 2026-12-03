@@ -1,0 +1,16 @@
+{
+  "name": "pakpay-server",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Muhammad Yahya Kaka",
+  "description": "PakPay API - Express server with a JSON file database",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
